@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3826a33b-0890-40c4-9d82-f7eeb6bab368"
+      }
+    },
+    "owner": "israelasidere"
   }
 }
