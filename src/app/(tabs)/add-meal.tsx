@@ -1,4 +1,5 @@
 import { addMeal } from '@/storage/meals';
+import * as Haptics from 'expo-haptics';
 import { router } from 'expo-router';
 import { useState } from 'react';
 import {
@@ -10,6 +11,7 @@ import {
   View,
 } from 'react-native';
 import { colors, globalStyles } from '../styles/global';
+
 
 export default function AddMealScreen() {
   const [name, setName] = useState('');
@@ -39,6 +41,7 @@ export default function AddMealScreen() {
     setFat('');
 
     Alert.alert('Success', 'Meal added successfully!');
+    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
 
     router.push('/');
   };
